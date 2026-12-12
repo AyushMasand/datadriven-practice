@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Rapid Retry Detection](./practice/sql/rapid-retry-detection) | SQL | Hard | 2026-12-12 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-12 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-11-29 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-29 |

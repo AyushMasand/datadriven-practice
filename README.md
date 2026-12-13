@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [One Year to the Next](./practice/sql/one-year-to-the-next) | SQL | Hard | 2026-12-13 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-12-12 |
 | [Resolved vs Unresolved Alerts](./practice/sql/resolved-vs-unresolved-alerts) | SQL | Medium | 2026-12-12 |
 | [Rapid Retry Detection](./practice/sql/rapid-retry-detection) | SQL | Hard | 2026-12-12 |

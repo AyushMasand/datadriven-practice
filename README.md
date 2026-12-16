@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Content Sorted by Duration](./practice/sql/content-sorted-by-duration) | SQL | Hard | 2026-12-16 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-12-16 |
 | [One Year to the Next](./practice/sql/one-year-to-the-next) | SQL | Hard | 2026-12-13 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-12-12 |

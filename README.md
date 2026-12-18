@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-18 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-12-18 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-18 |
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-18 |

@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-18 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-12-18 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-12-17 |
-| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-12-17 |
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-17 |
 | [Second Highest Latency by Method](./practice/sql/second-highest-latency-by-method) | SQL | Medium | 2026-12-16 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-12-16 |
 | [Normalization Tradeoffs in Practice](./practice/sql/normalization-tradeoffs-in-practice) | SQL | Easy | 2026-12-16 |

@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Hard | 2026-12-22 |
+| [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-12-22 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-22 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-22 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-12-22 |

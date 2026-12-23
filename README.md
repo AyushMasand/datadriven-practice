@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-22 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-22 |
 | [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-12-22 |
-| [Top Repos by Successful Builds](./practice/sql/top-repos-by-successful-builds) | SQL | Easy | 2026-12-18 |
+| [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-18 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-18 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-12-18 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-18 |

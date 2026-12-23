@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-11-29 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-29 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-29 |
-| [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-11-27 |
+| [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-27 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-11-26 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-26 |
 | [Healthiest Service Check History](./practice/sql/healthiest-service-check-history) | SQL | Hard | 2026-11-26 |

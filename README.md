@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-29 |
 | [Second Purchase](./practice/sql/second-purchase) | SQL | Medium | 2026-11-27 |
 | [Campaign Bookend Engagement](./practice/sql/campaign-bookend-engagement) | SQL | Hard | 2026-11-26 |
-| [Tokens With Non-Read Scope Prefix](./practice/sql/tokens-with-non-read-scope-prefix) | SQL | Easy | 2026-11-26 |
+| [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-26 |
 | [Healthiest Service Check History](./practice/sql/healthiest-service-check-history) | SQL | Hard | 2026-11-26 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-11-26 |
 | [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-11-26 |

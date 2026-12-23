@@ -30,7 +30,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Medium | 2026-12-12 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-11-29 |
 | [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-11-29 |
-| [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-11-29 |
+| [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-11-29 |
 | [The Second Time Around](./practice/sql/the-second-time-around) | SQL | Medium | 2026-11-27 |
 | [Big Hello, Big Goodbye](./practice/sql/big-hello-big-goodbye) | SQL | Hard | 2026-11-26 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-11-26 |

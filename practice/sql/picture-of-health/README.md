@@ -1,8 +1,8 @@
-# Healthiest Service Check History
+# Picture of Health
 
-*The healthiest service. Full history.*
+*Only the healthiest patients get investigated*
 
-[SQL · Hard · on DataDriven](https://datadriven.io/problems/healthiest_service_check_history)
+[SQL · Hard · on DataDriven](https://datadriven.io/problems/picture_of_health)
 
 ## How it went
 

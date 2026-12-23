@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [Duplicated User Event Messages](./practice/sql/duplicated-user-event-messages) | SQL | Hard | 2026-12-22 |
 | [Active Duo](./practice/sql/active-duo) | SQL | Easy | 2026-12-22 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-22 |
-| [Above Category Average](./practice/sql/above-category-average) | SQL | Medium | 2026-12-22 |
+| [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-12-22 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-18 |
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-18 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-12-18 |

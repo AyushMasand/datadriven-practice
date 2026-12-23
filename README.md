@@ -18,7 +18,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-18 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-18 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-18 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-12-17 |
+| [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-17 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-17 |
 | [Second Highest Latency by Method](./practice/sql/second-highest-latency-by-method) | SQL | Medium | 2026-12-16 |
 | [In the Longest Shadow](./practice/sql/in-the-longest-shadow) | SQL | Hard | 2026-12-16 |

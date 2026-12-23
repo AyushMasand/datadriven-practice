@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-18 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-12-18 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-18 |
-| [Returning Buyers](./practice/sql/returning-buyers) | SQL | Hard | 2026-12-18 |
+| [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-18 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-18 |
 | [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-12-17 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-12-17 |

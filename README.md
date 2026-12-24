@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-12-22 |
 | [The Shop Window](./practice/sql/the-shop-window) | SQL | Medium | 2026-12-22 |
 | [All Green](./practice/sql/all-green) | SQL | Easy | 2026-12-18 |
-| [Content Viewer Penetration](./practice/sql/content-viewer-penetration) | SQL | Medium | 2026-12-18 |
+| [The Whole Audience](./practice/sql/the-whole-audience) | SQL | Medium | 2026-12-18 |
 | [The Switchboard](./practice/sql/the-switchboard) | SQL | Hard | 2026-12-18 |
 | [Three Clouds](./practice/sql/three-clouds) | SQL | Medium | 2026-12-18 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-18 |

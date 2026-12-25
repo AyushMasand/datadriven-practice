@@ -20,6 +20,6 @@ select
     END) as retained_users
 from signup_month m 
 left join page_views v 
-on v.user_id = m.user_id and m.signup_date < DATETRUNC(DAY,v.viewed_at)
+on v.user_id = m.user_id and m.signup_date < v.viewed_at
 group by DATETRUNC(MONTH,m.signup_date))t
 ORDER BY YEAR(cohort_month),MONTH(cohort_month)

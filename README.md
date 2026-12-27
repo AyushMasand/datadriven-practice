@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Minutes Go](./practice/sql/where-the-minutes-go) | SQL | Hard | 2026-12-27 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-27 |
 | [The Seventh Day](./practice/sql/the-seventh-day) | SQL | Hard | 2026-12-25 |
 | [The Second Send](./practice/sql/the-second-send) | SQL | Hard | 2026-12-22 |

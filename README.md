@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/minted_lark_1830), committ
 | [Shelf Worth](./practice/sql/shelf-worth) | SQL | Easy | 2026-12-16 |
 | [One Year to the Next](./practice/sql/one-year-to-the-next) | SQL | Hard | 2026-12-13 |
 | [Splitting the Load](./practice/sql/splitting-the-load) | SQL | Hard | 2026-12-12 |
-| [The All Clear](./practice/sql/the-all-clear) | SQL | Medium | 2026-12-12 |
+| [The All Clear](./practice/sql/the-all-clear) | SQL | Easy | 2026-12-12 |
 | [Please Try Again](./practice/sql/please-try-again) | SQL | Hard | 2026-12-12 |
 | [The Same Aisle](./practice/sql/the-same-aisle) | SQL | Easy | 2026-12-12 |
 | [Quarters Apart](./practice/sql/quarters-apart) | SQL | Hard | 2026-11-29 |
